@@ -1,0 +1,16 @@
+Review,Polarity,Sentiment
+This product is amazing and excellent!,0.8,Positive
+I love this product very much.,0.38,Positive
+The quality is fantastic.,0.4,Positive
+Very happy with my purchase.,1.0,Positive
+This is the best product ever.,1.0,Positive
+The product is terrible.,-1.0,Negative
+I hate this product.,-0.8,Negative
+Very poor quality and disappointing.,-0.56,Negative
+Worst purchase I have ever made.,-1.0,Negative
+The product is not good.,-0.35,Negative
+The product is okay.,0.5,Positive
+It is an average product.,-0.15,Negative
+Nothing special about this product.,0.35714285714285715,Positive
+The product is acceptable.,0.0,Neutral
+Delivery was normal.,0.15,Positive
